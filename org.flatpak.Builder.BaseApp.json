@@ -530,15 +530,10 @@
             ],
             "sources": [
                 {
-                    "type": "archive",
-                    "url": "https://github.com/ostreedev/ostree/releases/download/v2026.4/libostree-2026.4.tar.xz",
-                    "sha256": "b26c9016eb03bb4ee52cc00c642d56e00fc79ae7faac6bf4aa317d7451339ef7",
-                    "x-checker-data": {
-                        "type": "json",
-                        "url": "https://api.github.com/repos/ostreedev/ostree/releases/latest",
-                        "version-query": ".tag_name",
-                        "url-query": ".assets | first | .browser_download_url"
-                    }
+                    "type": "git",
+                    "url": "https://github.com/flathub-infra/ostree.git",
+                    "branch": "flathub/2026.7",
+                    "commit": "117cfbac8c6b87b854fed3e87f591dfaef3d955d"
                 }
             ]
         },
